@@ -1,0 +1,62 @@
+---
+title: "Day 2 Tasks & Activities"
+format: html
+echo: TRUE
+editor: visual
+---
+
+## Checking data types
+1. create a vector called vec_1 containing the following
+```{r}
+vec_1 <- c(2, 5, 9, 10, 8, 12, 1, 0)
+# What is the class of the vector? numeric
+class(vec_1)
+# What type of variable does it store? double
+typeof(vec_1)
+# Access the 3rd element and store as vec_1_e3, returns 9
+vec_1_e3 <- vec_1[3]
+vec_1_e3
+# Access the 1st element and store as vec_1_e1, returns 2
+vec_1_e1 <- vec_1[1]
+vec_1_e1
+# Access the 5th through 7th elements and store as vec_1_e5to7
+vec_1_e5to7 <- vec_1[5:7]
+vec_1_e5to7
+# Reassign vec_1 as a character using as.character, stored as vec_1_char. What does the output look like?
+vec_1_char <- as.character(vec_1)
+vec_1_char
+```
+2. Create a vector called vec_2
+```{r}
+vec_2 <- c(town = "Santa Barbara", location = "Rincon", swell = "south")
+# Taking a look at the vector
+# What is the class of vector elements? chracter
+class(vec_2)
+# What is the length of vec_2? length = 3
+length(vec_2)
+# Access the 2nd element by name and store as vec_2_e2
+vec_2_e2 <- vec_2["location"]
+vec_2_e2
+
+```
+Create a data frame in R
+```{r}
+df_1 <- data.frame(
+  region = c("A", "B", "A", "D"),
+  species = c("otter", "greate white", "sea lion", "gray whale"),
+  count = c(12, 2, 36, 6)
+)
+df_1
+# Return class data frame
+class(df_1)
+# species column, character
+class("species")
+# Find maximum value of count column store as max_count
+max_count <- max(df_1$count)
+max_count
+```
+## 2. Wild data
+```{r}
+
+```
+
