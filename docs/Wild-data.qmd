@@ -20,14 +20,14 @@ Read in the data
 mack_verts <- read.csv(here::here("data", "AS00601.csv"))
 view(mack_verts)
 names(mack_verts) <- tolower(names(mack_verts))
-mack_verts
+head(mack_verts)
 ```
 A but of wrangling & exploring
 ```{r}
 # Accessing
-mack_verts[2:3]
+#mack_verts[2:3]
 mack_verts[8]
-mack_verts[5,15]
+#mack_verts[5,15]
 
 # store 5th value in column WEIGHT
 mack_verts[5,15]
@@ -51,12 +51,24 @@ Make a scatterplot of salamander length x weight
 ```{r}
 ggplot(data = mc_salamander, aes(x = length1, y = weight)) +
   geom_jitter(color = "coral", shape = "diamond", size = 2) +
-  theme_classic()
+  theme_classic() +
+  labs( titile = "Salamander length vs. Wieght",
+        x = "Snout-vent length (mm)",
+        y = "Weight (gm)")
 
 ```
 ```{r}
 mc_trout <- mack_verts %>%
   dplyr::filter(species == "ONCL")
 mc_trout
+```
+
+```{r}
+ggplot(data = mc_trout, aes(x = length1, y = weight)) +
+  geom_jitter(color = "purple", shape = "diamond", size = 2) +
+  theme_classic() +
+  labs( titile = "Salamander length vs. Wieght",
+        x = "Snout-vent length (mm)",
+        y = "Weight (gm)")
 ```
 
